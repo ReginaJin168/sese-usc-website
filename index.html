@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SESE at USC | Society of Engineers, Scientists, and Entrepreneurs</title>
+    <meta
+      name="description"
+      content="SESE at USC connects emerging research with real-world problems through technical learning, research exchange, entrepreneurship education, and career development."
+    />
+    <meta property="og:title" content="SESE at USC" />
+    <meta property="og:description" content="Society of Engineers, Scientists, and Entrepreneurs at the University of Southern California." />
+    <meta property="og:image" content="images/logo-original.jpg" />
+    <meta name="theme-color" content="#09090d" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&family=Unbounded:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ============ NAV ============ -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a href="#top" class="nav__brand" aria-label="SESE at USC home">
+          <img src="sese-wordmark.svg" alt="SESE" class="nav__wordmark" width="72" height="18" />
+          <span class="nav__at" data-usc-mark>at USC</span>
+        </a>
+        <nav class="nav__links" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#departments">Departments</a>
+          <a href="#events">Events</a>
+          <a href="#team">Team</a>
+        </nav>
+        <a href="#join" class="btn btn--ghost btn--sm nav__cta">Join Us</a>
+        <button class="nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="#about">About</a>
+        <a href="#departments">Departments</a>
+        <a href="#events">Events</a>
+        <a href="#team">Team</a>
+        <a href="#join" class="btn btn--light">Join Us</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="top">
+        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="hero__grid" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="chip hero__chip"><span class="chip__dot"></span><span data-usc-chip>University of Southern California</span></p>
+          <h1 class="hero__title">
+            <span class="sr-only">SESE: Society of Engineers, Scientists, and Entrepreneurs at USC</span>
+            <svg class="hero__wordmark" viewBox="0 0 496 124" aria-hidden="true">
+              <path class="l" style="--i:0" d="M12 0H95L107 12V37H83V25H24V49H95L107 61V112L95 124H12L0 112V87H24V99H83V74H12L0 62V12Z" />
+              <path class="l" style="--i:1" transform="translate(133)" d="M0 0H102V25H24V49H95V74H24V99H102V124H0Z" />
+              <path class="l" style="--i:2" transform="translate(261)" d="M12 0H95L107 12V37H83V25H24V49H95L107 61V112L95 124H12L0 112V87H24V99H83V74H12L0 62V12Z" />
+              <path class="l" style="--i:3" transform="translate(394)" d="M0 0H102V25H24V49H95V74H24V99H102V124H0Z" />
+            </svg>
+          </h1>
+          <p class="hero__subtitle">Society of Engineers, Scientists, and Entrepreneurs</p>
+          <div class="hero__actions">
+            <a href="#join" class="btn btn--light">Join Us <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            <a href="#about" class="btn btn--ghost">Learn More</a>
+          </div>
+        </div>
+        <a href="#about" class="hero__scroll" aria-label="Scroll to explore">
+          <span>Scroll to explore</span>
+          <i class="mouse"><i></i></i>
+        </a>
+      </section>
+
+      <!-- ============ MARQUEE ============ -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" data-marquee></div>
+      </div>
+
+      <!-- ============ ABOUT / MISSION ============ -->
+      <section class="section section--surface" id="about">
+        <div class="container">
+          <p class="eyebrow reveal">Our Mission</p>
+          <p class="statement" data-words></p>
+          <p class="lead reveal" data-community></p>
+          <div class="goals" data-goals></div>
+        </div>
+      </section>
+
+      <!-- ============ DEPARTMENTS ============ -->
+      <section class="section" id="departments">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow reveal">How We Work</p>
+            <h2 class="h2 split">Our Departments</h2>
+            <p class="lead reveal">Five teams, one community. Every member can find a home in at least one of them.</p>
+          </div>
+          <div class="orbit" data-orbit>
+            <div class="orbit__rings" aria-hidden="true">
+              <i class="ring ring--1"></i><i class="ring ring--2"></i><i class="ring ring--3"></i>
+            </div>
+            <div class="orbit__core">
+              <img src="sese-wordmark.svg" alt="SESE" width="96" height="24" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EVENTS ============ -->
+      <section class="section section--surface" id="events">
+        <div class="container">
+          <div class="section-head section-head--row">
+            <div>
+              <p class="eyebrow reveal">What We Do</p>
+              <h2 class="h2 split">Events &amp; Programs</h2>
+            </div>
+            <p class="lead reveal">From monthly coffee chats to our Spring 2027 career fair, there is always a way to meet people building what comes next.</p>
+          </div>
+          <div class="bento" data-events></div>
+        </div>
+      </section>
+
+      <!-- ============ TYPEWRITER ============ -->
+      <section class="section typewriter-section">
+        <div class="container center">
+          <p class="typewriter" aria-live="polite">
+            We are <span class="typewriter__word" data-typewriter></span><span class="typewriter__caret" aria-hidden="true"></span>
+          </p>
+          <p class="lead reveal">Bridging engineering, science, business, and communication at USC.</p>
+        </div>
+      </section>
+
+      <!-- ============ TEAM ============ -->
+      <section class="section section--surface" id="team">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow reveal">Leadership</p>
+            <h2 class="h2 split">Meet the Team</h2>
+            <p class="lead reveal">The founding executive board building SESE at USC.</p>
+          </div>
+          <div class="team" data-team></div>
+        </div>
+      </section>
+
+      <!-- ============ JOIN ============ -->
+      <section class="section join" id="join">
+        <div class="join__glow" aria-hidden="true"></div>
+        <div class="container">
+          <div class="join__card reveal">
+            <div class="join__intro">
+              <p class="eyebrow">Membership</p>
+              <h2 class="h2">Free, and open to every USC student.</h2>
+              <p class="lead">
+                No application, no dues, no prerequisites. Whether you study engineering, science, business, or
+                communication, if you are curious about turning research into impact, you belong here.
+              </p>
+              <div class="join__actions">
+                <a class="btn btn--gold" data-join-link href="#join">Join SESE <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+                <a class="btn btn--ghost" data-email-link href="#">Email Us</a>
+              </div>
+            </div>
+            <ol class="steps" data-steps></ol>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="footer__lockup">
+            <a href="#top" class="footer__logo" aria-label="SESE at USC home">
+              <img src="images/logo-full-white.png" alt="SESE — Society of Engineers, Scientists, and Entrepreneurs" width="254" height="109" />
+            </a>
+            <div class="footer__usc" data-usc-footer></div>
+          </div>
+          <p>Society of Engineers, Scientists, and Entrepreneurs at the University of Southern California.</p>
+          <div class="socials" data-socials></div>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#departments">Departments</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#team">Team</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Get Involved</h3>
+          <ul>
+            <li><a href="#join">Become a member</a></li>
+            <li><a data-email-link href="#">Partner with us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer__contact">
+            <li><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg><a data-email-link data-email-text href="#"></a></li>
+            <li><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" /><circle cx="12" cy="9" r="2.5" /></svg><span data-location></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <p>© <span data-year></span> SESE at USC. Student-run organization.</p>
+        <a href="#top" class="footer__top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
