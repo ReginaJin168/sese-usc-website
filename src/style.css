@@ -1284,7 +1284,7 @@ a {
   gap: 48px;
 }
 .footer__logo img {
-  width: 164px;
+  width: clamp(120px, 12vw, 164px);
   height: auto;
   opacity: 0.95;
 }
@@ -1384,13 +1384,12 @@ a {
 .footer__lockup {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
+  gap: clamp(12px, 1.6vw, 20px);
 }
 .footer__usc:not(:empty) {
   display: flex;
   align-items: center;
-  padding-left: 20px;
+  padding-left: clamp(12px, 1.6vw, 20px);
   border-left: 1px solid var(--line-strong);
 }
 .usc-plate {
@@ -1402,7 +1401,7 @@ a {
   box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.8);
 }
 .usc-logo {
-  height: 30px;
+  height: clamp(22px, 2.2vw, 30px);
   width: auto;
 }
 .footer__brand {
