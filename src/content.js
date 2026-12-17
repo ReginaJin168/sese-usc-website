@@ -20,11 +20,10 @@ export const site = {
   // TODO: paste the interest / membership form link (Google Form, EngageSC page, etc.).
   joinFormUrl: '#join',
   location: 'University of Southern California · Los Angeles, CA',
-  // USC logo slot. Put the approved file in /public/images/ (e.g. 'images/usc-logo.png')
-  // and set the path here. While it is '', the site shows "USC" as text instead.
-  // Check USC's student-organization logo rules (Campus Activities / Trademarks &
-  // Licensing) before using any official USC mark.
-  uscLogo: '',
+  // USC logo, shown in the footer next to the SESE logo. Set to '' to hide it.
+  // USC limits how student organizations may use official marks; check with
+  // Campus Activities / Trademarks & Licensing and remove it here if asked.
+  uscLogo: 'images/usc-logo.png',
   // Leave a link as '' to hide that icon in the footer.
   socials: {
     instagram: '',

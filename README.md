@@ -27,7 +27,7 @@ Almost everything lives in **`src/content.js`**:
 | What you want to change | Where |
 | --- | --- |
 | Contact email, join-form link, location, social links | `site` |
-| USC logo (shown next to the SESE logo) | `site.uscLogo` |
+| USC logo (footer, next to the SESE logo) | `site.uscLogo` |
 | Mission text and the four goal cards | `mission`, `community`, `goals` |
 | The five departments | `departments` |
 | Events (Coffee Chats, workshops, talks, career fair) | `events` |
@@ -43,7 +43,7 @@ Put image files in **`public/images/`**, then point to them from `src/content.js
 
 - **Team headshots:** set `photo: 'images/regina.jpg'` on a team member. Portrait (4:5) images look best. Leave `''` to show initials instead.
 - **Event photos:** set `image: 'images/coffee-chat.jpg'` on an event. Leave `''` to show the built-in placeholder artwork.
-- **USC logo:** add the approved file (for example `public/images/usc-logo.png`, white or light version for the dark background) and set `site.uscLogo: 'images/usc-logo.png'`. It appears in the nav, the hero badge, and the footer. Check USC's rules for student organizations using university marks (Campus Activities / Trademarks & Licensing) before using it.
+- **USC logo:** `public/images/usc-logo.png`, set by `site.uscLogo`. It appears in the footer next to the SESE logo, on a white plate. USC limits how student organizations may use official marks (check with Campus Activities / Trademarks & Licensing); to remove it, set `site.uscLogo: ''`.
 
 ### Logos
 
@@ -63,7 +63,7 @@ Put image files in **`public/images/`**, then point to them from `src/content.js
 - [ ] `site.email` (currently a placeholder address)
 - [ ] `site.joinFormUrl` (interest form link; currently scrolls to the Join section)
 - [ ] `site.socials` (Instagram, LinkedIn, Discord)
-- [ ] `site.uscLogo` (once the USC logo use is approved)
+- [ ] Confirm the USC logo use is allowed (`site.uscLogo`)
 - [ ] Team headshots and event photos
 
 ## Deploy

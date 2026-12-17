@@ -59,11 +59,10 @@ function render() {
   $('[data-location]').textContent = site.location;
 
   // USC logo slot (falls back to text while site.uscLogo is empty)
+  // Shown in the footer on a white plate (the file has a white background).
   if (site.uscLogo) {
-    const img = (cls) => `<img class="${cls}" src="${esc(site.uscLogo)}" alt="USC" />`;
-    $('[data-usc-mark]').innerHTML = `<span class="usc-x">×</span>${img('usc-logo usc-logo--nav')}`;
-    $('[data-usc-chip]').insertAdjacentHTML('beforebegin', img('usc-logo usc-logo--chip'));
-    $('[data-usc-footer]').innerHTML = `<span class="usc-x">×</span>${img('usc-logo usc-logo--footer')}`;
+    $('[data-usc-footer]').innerHTML = `
+      <span class="usc-plate"><img class="usc-logo" src="${esc(site.uscLogo)}" alt="University of Southern California" width="601" height="197" loading="lazy" /></span>`;
   }
   $('[data-year]').textContent = new Date().getFullYear();
 

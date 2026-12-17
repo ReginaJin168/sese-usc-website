@@ -1284,7 +1284,7 @@ a {
   gap: 48px;
 }
 .footer__logo img {
-  width: 190px;
+  width: 164px;
   height: auto;
   opacity: 0.95;
 }
@@ -1380,43 +1380,30 @@ a {
   color: var(--text);
 }
 
-/* ---------- USC logo slot ---------- */
-.usc-logo {
-  width: auto;
-  object-fit: contain;
-}
-.usc-logo--nav {
-  height: 20px;
-}
-.usc-logo--chip {
-  height: 16px;
-}
-.usc-logo--footer {
-  height: 44px;
-}
-.usc-x {
-  color: var(--dim);
-  margin-right: 8px;
-  font-family: var(--font-mono);
-}
-.nav__at:has(.usc-logo) {
-  display: inline-flex;
-  align-items: center;
-  align-self: center;
-}
+/* ---------- USC logo (footer) ---------- */
 .footer__lockup {
   display: flex;
   align-items: center;
-  gap: 18px;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 .footer__usc:not(:empty) {
   display: flex;
   align-items: center;
-  padding-left: 18px;
+  padding-left: 20px;
   border-left: 1px solid var(--line-strong);
 }
-.footer__usc .usc-x {
-  display: none;
+.usc-plate {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.8);
+}
+.usc-logo {
+  height: 30px;
+  width: auto;
 }
 .footer__brand {
   display: flex;
