@@ -58,11 +58,15 @@ function render() {
   });
   $('[data-location]').textContent = site.location;
 
-  // USC logo slot (falls back to text while site.uscLogo is empty)
-  // Shown in the footer on a white plate (the file has a white background).
+  // USC logo: shown in the About section and the footer, each on a white
+  // plate (the file has a white background). Hidden while site.uscLogo is empty.
   if (site.uscLogo) {
-    $('[data-usc-footer]').innerHTML = `
-      <span class="usc-plate"><img class="usc-logo" src="${esc(site.uscLogo)}" alt="University of Southern California" width="601" height="197" loading="lazy" /></span>`;
+    const uscImg = (cls) =>
+      `<span class="usc-plate ${cls}"><img class="usc-logo" src="${esc(site.uscLogo)}" alt="University of Southern California" width="601" height="197" loading="lazy" /></span>`;
+    $('[data-usc-footer]').innerHTML = uscImg('');
+    $('[data-usc-about]').innerHTML = `
+      ${uscImg('usc-plate--lg')}
+      <p>A student-run community at the <strong>University of Southern California</strong>, open to every major and every year.</p>`;
   }
   $('[data-year]').textContent = new Date().getFullYear();
 

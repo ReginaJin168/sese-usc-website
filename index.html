@@ -10,9 +10,11 @@
     />
     <meta property="og:title" content="SESE at USC" />
     <meta property="og:description" content="Society of Engineers, Scientists, and Entrepreneurs at the University of Southern California." />
-    <meta property="og:image" content="images/logo-original.jpg" />
+    <meta property="og:image" content="images/og-image.jpg" />
     <meta name="theme-color" content="#09090d" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -27,7 +29,8 @@
     <header class="nav" id="nav">
       <div class="nav__inner">
         <a href="#top" class="nav__brand" aria-label="SESE at USC home">
-          <img src="sese-wordmark.svg" alt="SESE" class="nav__wordmark" width="72" height="18" />
+          <img src="images/sese-mark.png" alt="" class="nav__mark" width="360" height="415" />
+          <img src="sese-wordmark.svg" alt="SESE" class="nav__wordmark" width="468" height="124" />
           <span class="nav__at">at USC</span>
         </a>
         <nav class="nav__links" aria-label="Primary">
@@ -60,12 +63,15 @@
           <p class="chip hero__chip"><span class="chip__dot"></span>University of Southern California</p>
           <h1 class="hero__title">
             <span class="sr-only">SESE: Society of Engineers, Scientists, and Entrepreneurs at USC</span>
-            <svg class="hero__wordmark" viewBox="0 0 496 124" aria-hidden="true">
-              <path class="l" style="--i:0" d="M12 0H95L107 12V37H83V25H24V49H95L107 61V112L95 124H12L0 112V87H24V99H83V74H12L0 62V12Z" />
-              <path class="l" style="--i:1" transform="translate(133)" d="M0 0H102V25H24V49H95V74H24V99H102V124H0Z" />
-              <path class="l" style="--i:2" transform="translate(261)" d="M12 0H95L107 12V37H83V25H24V49H95L107 61V112L95 124H12L0 112V87H24V99H83V74H12L0 62V12Z" />
-              <path class="l" style="--i:3" transform="translate(394)" d="M0 0H102V25H24V49H95V74H24V99H102V124H0Z" />
-            </svg>
+            <span class="hero__lockup" aria-hidden="true">
+              <img class="hero__mark" src="images/sese-mark.png" alt="" width="360" height="415" />
+              <svg class="hero__wordmark" viewBox="0 0 468 124">
+                <path class="l" style="--i:0" d="M12 0H95L107 12V37H84V25H24V50H95L107 62V112L95 124H12L0 112V87H24V99H84V74H12L0 66V12Z" />
+                <path class="l" style="--i:1" transform="translate(124)" d="M0 0H101V25H24V50H95V74H24V99H101V124H0Z" />
+                <path class="l" style="--i:2" transform="translate(242)" d="M12 0H95L107 12V37H84V25H24V50H95L107 62V112L95 124H12L0 112V87H24V99H84V74H12L0 66V12Z" />
+                <path class="l" style="--i:3" transform="translate(366)" d="M0 0H101V25H24V50H95V74H24V99H101V124H0Z" />
+              </svg>
+            </span>
           </h1>
           <p class="hero__subtitle">Society of Engineers, Scientists, and Entrepreneurs</p>
           <div class="hero__actions">
@@ -90,6 +96,7 @@
           <p class="eyebrow reveal">Our Mission</p>
           <p class="statement" data-words></p>
           <p class="lead reveal" data-community></p>
+          <div class="about__home reveal" data-usc-about></div>
           <div class="goals" data-goals></div>
         </div>
       </section>
@@ -107,7 +114,7 @@
               <i class="ring ring--1"></i><i class="ring ring--2"></i><i class="ring ring--3"></i>
             </div>
             <div class="orbit__core">
-              <img src="sese-wordmark.svg" alt="SESE" width="96" height="24" />
+              <img src="images/sese-mark.png" alt="SESE" width="360" height="415" />
             </div>
           </div>
         </div>
@@ -178,7 +185,7 @@
         <div class="footer__brand">
           <div class="footer__lockup">
             <a href="#top" class="footer__logo" aria-label="SESE at USC home">
-              <img src="images/logo-full-white.png" alt="SESE — Society of Engineers, Scientists, and Entrepreneurs" width="254" height="109" />
+              <img src="images/sese-lockup.png" alt="SESE — Society of Engineers, Scientists, and Entrepreneurs" width="800" height="278" />
             </a>
             <div class="footer__usc" data-usc-footer></div>
           </div>

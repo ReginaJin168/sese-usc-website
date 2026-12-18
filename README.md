@@ -43,14 +43,15 @@ Put image files in **`public/images/`**, then point to them from `src/content.js
 
 - **Team headshots:** set `photo: 'images/regina.jpg'` on a team member. Portrait (4:5) images look best. Leave `''` to show initials instead.
 - **Event photos:** set `image: 'images/coffee-chat.jpg'` on an event. Leave `''` to show the built-in placeholder artwork.
-- **USC logo:** `public/images/usc-logo.png`, set by `site.uscLogo`. It appears in the footer next to the SESE logo, on a white plate. USC limits how student organizations may use official marks (check with Campus Activities / Trademarks & Licensing); to remove it, set `site.uscLogo: ''`.
+- **USC logo:** `public/images/usc-logo.png`, set by `site.uscLogo`. It appears in the About section and in the footer next to the SESE logo, each time on a white plate. USC limits how student organizations may use official marks (check with Campus Activities / Trademarks & Licensing); to remove it, set `site.uscLogo: ''`.
 
 ### Logos
 
-- `public/sese-wordmark.svg`: the SESE letters, vectorized from the club logo (used in the nav, the hero, and the departments diagram).
-- `public/images/logo-full-white.png`: full logo with tagline on a transparent background (footer).
-- `public/images/logo-original.jpg`: the original square logo (used as the social-share image).
-- `public/favicon.svg`: browser-tab icon.
+- `public/images/sese-mark.png`: the hexagon mark (gear and atom) on a transparent background, cut from the official horizontal logo. Used in the nav, the hero, and the departments diagram.
+- `public/sese-wordmark.svg`: the SESE letters as a vector, traced from the official logo. The hero animates each letter, so it uses inline paths in `index.html` with the same shapes.
+- `public/images/sese-lockup.png`: the full horizontal logo (mark, letters, and full name) on a transparent background, used in the footer.
+- `public/images/og-image.jpg`: the official logo at 1200×630 on its dark background, used as the social-share image.
+- `public/favicon.png`, `public/favicon.ico`, `public/apple-touch-icon.png`: browser-tab and home-screen icons (the hexagon mark on a dark tile).
 
 ### Layout and styles
 

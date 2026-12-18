@@ -366,13 +366,17 @@ a {
 }
 .nav__brand {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 9px;
 }
-.nav__wordmark {
-  height: 18px;
+.nav__mark {
+  height: 30px;
   width: auto;
-  transform: translateY(2px);
+  margin-right: 1px;
+}
+.nav__wordmark {
+  height: 16px;
+  width: auto;
 }
 .nav__at {
   font-family: var(--font-mono);
@@ -541,10 +545,34 @@ a {
   margin: clamp(28px, 4vw, 44px) 0 clamp(22px, 3vw, 32px);
   line-height: 0;
 }
-.hero__wordmark {
-  width: min(100%, 880px);
-  height: auto;
+.hero__lockup {
+  /* Mirrors the official horizontal lockup: hexagon mark, then the wordmark */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5.2%;
+  width: min(100%, 940px);
   margin: 0 auto;
+}
+.hero__mark {
+  flex: 0 0 auto;
+  width: 29.6%;
+  height: auto;
+  filter: drop-shadow(0 0 48px rgba(52, 104, 196, 0.35));
+  animation: mark-in 1.4s var(--ease) 0.2s both;
+}
+@keyframes mark-in {
+  from {
+    opacity: 0;
+    scale: 0.82;
+    rotate: -30deg;
+    filter: blur(10px);
+  }
+}
+.hero__wordmark {
+  flex: 1 1 0;
+  min-width: 0;
+  height: auto;
   overflow: visible;
   fill: #fff;
   filter: drop-shadow(0 20px 60px rgba(0, 0, 0, 0.6));
@@ -696,6 +724,35 @@ a {
 }
 #about .lead {
   max-width: 680px;
+}
+.about__home {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.4vw, 28px);
+  margin-top: clamp(28px, 4vw, 40px);
+  padding-top: clamp(24px, 3vw, 32px);
+  border-top: 1px solid var(--line);
+  max-width: 680px;
+}
+.about__home:empty {
+  display: none;
+}
+.about__home p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+.about__home strong {
+  color: var(--text, #f3f3f6);
+  font-weight: 500;
+}
+.usc-plate--lg {
+  flex: 0 0 auto;
+  padding: 10px 16px;
+}
+.usc-plate--lg .usc-logo {
+  height: clamp(30px, 3.4vw, 42px);
 }
 
 .goals {
@@ -853,7 +910,7 @@ a {
     0 0 80px -10px rgba(200, 16, 46, 0.55);
 }
 .orbit__core img {
-  width: 92px;
+  width: 74px;
   height: auto;
 }
 .dept {
@@ -1284,7 +1341,7 @@ a {
   gap: 48px;
 }
 .footer__logo img {
-  width: clamp(120px, 12vw, 164px);
+  width: clamp(140px, 14vw, 188px);
   height: auto;
   opacity: 0.95;
 }
@@ -1539,6 +1596,13 @@ a {
   }
   .footer__grid {
     gap: 36px;
+  }
+  .about__home {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav__mark {
+    height: 26px;
   }
 }
 
