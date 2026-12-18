@@ -16,8 +16,8 @@ export const site = {
   name: 'SESE at USC',
   fullName: 'Society of Engineers, Scientists, and Entrepreneurs',
   email: 'sese@usc.edu',
-  // TODO: paste the interest / membership form link (Google Form, EngageSC page, etc.).
-  joinFormUrl: '#join',
+  // Interest form (Google Form; only USC Google accounts can respond).
+  joinFormUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSdcEDLiCp84-64nd9uN2g-A5BHWZxoQebf_EbcsLX9Yh0wL8Q/viewform',
   location: 'University of Southern California · Los Angeles, CA',
   // USC logo, shown in the footer next to the SESE logo. Set to '' to hide it.
   // USC limits how student organizations may use official marks; check with
