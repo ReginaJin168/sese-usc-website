@@ -15,8 +15,7 @@
 export const site = {
   name: 'SESE at USC',
   fullName: 'Society of Engineers, Scientists, and Entrepreneurs',
-  // TODO: replace with the club's real email before launch.
-  email: 'sese.usc@example.com',
+  email: 'sese@usc.edu',
   // TODO: paste the interest / membership form link (Google Form, EngageSC page, etc.).
   joinFormUrl: '#join',
   location: 'University of Southern California · Los Angeles, CA',

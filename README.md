@@ -61,7 +61,7 @@ Put image files in **`public/images/`**, then point to them from `src/content.js
 
 ### Placeholders to fill before launch
 
-- [ ] `site.email` (currently a placeholder address)
+- [x] `site.email` (sese@usc.edu)
 - [ ] `site.joinFormUrl` (interest form link; currently scrolls to the Join section)
 - [ ] `site.socials` (Instagram, LinkedIn, Discord)
 - [ ] Confirm the USC logo use is allowed (`site.uscLogo`)
