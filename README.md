@@ -43,7 +43,7 @@ Put image files in **`public/images/`**, then point to them from `src/content.js
 
 - **Team headshots:** set `photo: 'images/regina.jpg'` on a team member. Portrait (4:5) images look best. Leave `''` to show initials instead.
 - **Event photos:** set `image: 'images/coffee-chat.jpg'` on an event. Leave `''` to show the built-in placeholder artwork.
-- **USC logo:** `public/images/usc-logo.png`, set by `site.uscLogo`. It appears in the About section and in the footer next to the SESE logo, each time on a white plate. USC limits how student organizations may use official marks (check with Campus Activities / Trademarks & Licensing); to remove it, set `site.uscLogo: ''`.
+- **USC logo:** `public/images/usc-logo.png`, set by `site.uscLogo`. It appears in the nav bar, the About section, and the footer next to the SESE logo, each time on a white plate. USC limits how student organizations may use official marks (check with Campus Activities / Trademarks & Licensing); to remove it, set `site.uscLogo: ''`.
 
 ### Logos
 

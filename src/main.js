@@ -64,6 +64,9 @@ function render() {
     const uscImg = (cls) =>
       `<span class="usc-plate ${cls}"><img class="usc-logo" src="${esc(site.uscLogo)}" alt="University of Southern California" width="601" height="197" loading="lazy" /></span>`;
     $('[data-usc-footer]').innerHTML = uscImg('');
+    const navUsc = $('[data-usc-nav]');
+    navUsc.className = 'nav__usc';
+    navUsc.innerHTML = `<span class="usc-plate usc-plate--sm"><img class="usc-logo" src="${esc(site.uscLogo)}" alt="at USC" width="601" height="197" /></span>`;
     $('[data-usc-about]').innerHTML = `
       ${uscImg('usc-plate--lg')}
       <p>A student-run community at the <strong>University of Southern California</strong>, open to every major and every year.</p>`;

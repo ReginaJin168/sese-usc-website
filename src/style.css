@@ -384,6 +384,21 @@ a {
   color: var(--muted);
   letter-spacing: 0.06em;
 }
+.nav__usc {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 5px;
+  padding-left: 14px;
+  border-left: 1px solid var(--line-strong);
+}
+.usc-plate--sm {
+  padding: 4px 7px;
+  border-radius: 7px;
+  box-shadow: none;
+}
+.usc-plate--sm .usc-logo {
+  height: 17px;
+}
 .nav__links {
   display: flex;
   gap: 4px;
